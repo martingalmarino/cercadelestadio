@@ -1,4 +1,4 @@
-# Ingesta 2026-12-02
+# Ingesta 2026-12-04
 
 ## Fuentes
 
@@ -7,11 +7,11 @@
 
 ## Nuevos
 
-Ninguno.
+- Rels B (rels-b-movistar-arena-2027-05-08): 2027-05-08 · confirmed
 
 ## Nuevas funciones
 
-- Deep Purple (deep-purple-movistar-arena-2027-04-19): nueva función 2027-04-19 21:00 (otras: 2026-12-10)
+- Trueno (trueno-movistar-arena-2027-04-06): nueva función 2027-04-06 21:00 (otras: 2027-04-11)
 
 ## Reprogramados
 
@@ -19,18 +19,12 @@ Ninguno.
 
 ## Cambiados
 
-- ULISES BUENO (ulises-bueno-movistar-arena): pasó a past
-- María Becerra (maria-becerra-movistar-arena-2026-11-26): pasó a past
-- María Becerra (maria-becerra-movistar-arena-2026-11-27): pasó a past
-- Paulo Londra (paulo-londra-movistar-arena): pasó a past
-- Ed Sheeran (ed-sheeran-tomas-duco): pasó a past
-- Power Up Orchestra (power-up-orchestra-movistar-arena): pasó a past
-- Omar Courtz (omar-courtz-movistar-arena): pasó a past
-- BABYMETAL (babymetal-movistar-arena): pasó a past
+- Omar Courtz (omar-courtz-movistar-arena-2026-12-02): pasó a past
+- Omar Courtz (omar-courtz-movistar-arena-2026-12-03): pasó a past
 
 ## A revisar
 
-Ninguno.
+- Deep Purple (deep-purple-movistar-arena): falta en movistar-arena desde hace 2 corridas
 
 ## Sin venue
 
@@ -38,5 +32,4 @@ Ninguno.
 
 ## Posibles anuncios
 
-- movistar-arena — Chapeaux, la banda de Popstars 2026: cuándo es su primer show en el Movistar Arena y cómo comprar entradas — https://www.lanacion.com.ar/que-sale/chapeaux-la-banda-de-popstars-2026-cuando-es-su-primer-show-en-el-movistar-arena-y-como-comprar-nid04112026/ — La Nación Espectáculos
-- movistar-arena — Quién toca en el Movistar Arena hoy: todos los recitales de diciembre 2026 en la Argentina — https://www.lanacion.com.ar/espectaculos/quien-toca-en-el-movistar-arena-hoy-todos-los-recitales-de-diciembre-2026-en-la-argentina-nid29112026/ — La Nación Espectáculos
+- movistar-arena — Salió a la luz la supuesta interna entre la China Suárez y el elenco de En el barro por el show de María Becerra — https://www.lanacion.com.ar/espectaculos/salio-a-la-luz-la-supuesta-interna-entre-la-china-suarez-y-el-elenco-de-en-el-barro-por-el-show-de-nid02122026/ — La Nación Espectáculos
