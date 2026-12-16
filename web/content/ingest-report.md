@@ -1,20 +1,17 @@
-# Ingesta 2026-12-12
+# Ingesta 2026-12-16
 
 ## Fuentes
 
-- movistar-arena: 68 eventos
+- movistar-arena: 62 eventos
 - thesportsdb: 488 eventos leídos, 0 coincidieron con nuestros estadios
 
 ## Nuevos
 
-- Q Lokura (q-lokura-movistar-arena-2027-03-26): 2027-03-26 · confirmed
+Ninguno.
 
 ## Nuevas funciones
 
-- IAN LUCAS (ian-lucas-movistar-arena-2027-03-14-2): nueva función 2027-03-14 15:30 (otras: 2027-03-14)
-- Quevedo (quevedo-movistar-arena-2027-04-28): nueva función 2027-04-28 21:00 (otras: 2027-04-27)
-- Quevedo (quevedo-movistar-arena-2027-04-29): nueva función 2027-04-29 21:00 (otras: 2027-04-27, 2027-04-28)
-- Quevedo (quevedo-movistar-arena-2027-04-30): nueva función 2027-04-30 21:00 (otras: 2027-04-27, 2027-04-28, 2027-04-29)
+Ninguno.
 
 ## Reprogramados
 
@@ -22,9 +19,11 @@ Ninguno.
 
 ## Cambiados
 
-- Deep Purple (deep-purple-movistar-arena): pasó a past
-- Maná (mana-estadio-monumental): pasó a past
-- GABRIEL ROLÓN (gabriel-rolon-movistar-arena): pasó a past
+- Alejo Igoa (alejo-igoa-movistar-arena): pasó a past
+- Alejo Igoa (alejo-igoa-movistar-arena-2026-12-12): pasó a past
+- Alejo Igoa (alejo-igoa-movistar-arena-2026-12-13): pasó a past
+- Slayer (slayer-movistar-arena): pasó a past
+- K4OS (k4os-movistar-arena): pasó a past
 
 ## A revisar
 
@@ -36,6 +35,6 @@ Ninguno.
 
 ## Posibles anuncios
 
-- jose-amalfitani — Xuxa regresa a la Argentina: cuándo será el show en Vélez y cómo conseguir las entradas — https://www.lanacion.com.ar/espectaculos/musica/xuxa-regresa-a-la-argentina-cuando-sera-el-show-en-velez-y-como-conseguir-las-entradas-nid11122026/ — La Nación Espectáculos
-- estadio-monumental — Maná en River: un viaje por sus cuatro décadas, la cercanía con el público y un homenaje con acento argentino — https://www.lanacion.com.ar/espectaculos/musica/mana-en-river-un-viaje-por-sus-cuatro-decadas-la-cercania-con-el-publico-y-un-homenaje-con-acento-nid11122026/ — La Nación Espectáculos
-- jose-amalfitani — Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya comenzó la venta general — https://www.lanacion.com.ar/espectaculos/musica/luis-miguel-en-la-argentina-se-agoto-la-preventa-para-sus-shows-en-velez-y-ya-comenzo-la-venta-nid10122026/ — La Nación Espectáculos
+- jose-amalfitani — Xuxa en la Argentina 2027: cómo comprar las entradas para el show y el precio de los tickets — https://www.lanacion.com.ar/espectaculos/xuxa-en-la-argentina-2027-como-comprar-las-entradas-y-el-precio-de-los-tickets-nid15122026/ — La Nación Espectáculos
+- jose-amalfitani — Xuxa en Argentina: anunciaron una segunda fecha y los detalles para sacar las entradas — https://www.lanacion.com.ar/espectaculos/xuxa-en-argentina-anunciaron-una-segunda-fecha-y-los-detalles-para-sacar-las-entradas-nid15122026/ — La Nación Espectáculos
+- movistar-arena — Alejandro Sanz vuelve a Buenos Aires: cuál es la fecha del show en el Movistar Arena, cuáles son los precios de las entradas y cuándo comienza la preventa — https://www.lanacion.com.ar/que-sale/alejandro-sanz-argentina-2027-movistar-arena-entradas-precios-preventa-nid14122026/ — La Nación Espectáculos
