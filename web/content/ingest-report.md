@@ -1,4 +1,4 @@
-# Ingesta 2026-12-19
+# Ingesta 2026-12-20
 
 ## Fuentes
 
@@ -7,12 +7,12 @@
 
 ## Nuevos
 
-- Ismael Serrano (ismael-serrano-movistar-arena-2027-08-14): 2027-08-14 · confirmed
+Ninguno.
 
 ## Nuevas funciones
 
-- Alejandro Sanz (alejandro-sanz-movistar-arena-2027-03-15): nueva función 2027-03-15 21:00 (otras: 2027-03-09, 2027-03-10)
-- CHAPEAUX en vivo (chapeaux-en-vivo-movistar-arena-2027-05-27): nueva función 2027-05-27 21:00 (otras: 2027-01-21)
+- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2027-03-01): nueva función 2027-03-01 21:00 (otras: 2026-12-17, 2026-12-18, 2026-12-19)
+- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2027-03-02): nueva función 2027-03-02 21:00 (otras: 2026-12-17, 2026-12-18, 2026-12-19, 2027-03-01)
 
 ## Reprogramados
 
@@ -20,12 +20,11 @@ Ninguno.
 
 ## Cambiados
 
-- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2026-12-17): pasó a past
-- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2026-12-18): pasó a past
+- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2026-12-19): pasó a past
 
 ## A revisar
 
-Ninguno.
+- Chapeaux en vivo (chapeaux-en-vivo-movistar-arena-2027-01-21): falta en movistar-arena desde hace 2 corridas
 
 ## Sin venue
 
@@ -33,4 +32,4 @@ Ninguno.
 
 ## Posibles anuncios
 
-- movistar-arena — Bersuit lanzó una versión en vivo de "Vuelos" y renovó su compromiso con Abuelas de Plaza de Mayo — https://www.clarin.com/espectaculos/bersuit-lanzo-version-vivo-vuelos-renovo-compromiso-abuelas-plaza-mayo_0_rqiLnvIhRK.html — Clarín Espectáculos
+Ninguno.
