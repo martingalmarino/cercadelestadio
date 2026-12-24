@@ -1,20 +1,21 @@
-# Ingesta 2026-12-22
+# Ingesta 2026-12-24
 
 ## Fuentes
 
-- movistar-arena: 71 eventos
+- movistar-arena: 74 eventos
 - thesportsdb: 488 eventos leídos, 0 coincidieron con nuestros estadios
 
 ## Nuevos
 
-Ninguno.
+- La Banda de Carlitos y Euge Quevedo (la-banda-de-carlitos-y-euge-quevedo-movistar-arena-2027-03-04): 2027-03-04 · confirmed
+- Franco Escamilla (franco-escamilla-movistar-arena-2027-06-06): 2027-06-06 · confirmed
 
 ## Nuevas funciones
 
-- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2027-03-05): nueva función 2027-03-05 21:00 (otras: 2026-12-17, 2026-12-18, 2026-12-19, 2027-03-01, 2027-03-02)
-- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2027-03-06): nueva función 2027-03-06 21:00 (otras: 2026-12-17, 2026-12-18, 2026-12-19, 2027-03-01, 2027-03-02, 2027-03-05)
-- BOM: Lali + Miranda! / Miranda! + Lali (bom-lali-miranda-miranda-lali-movistar-arena-2027-03-07): nueva función 2027-03-07 21:00 (otras: 2026-12-17, 2026-12-18, 2026-12-19, 2027-03-01, 2027-03-02, 2027-03-05, 2027-03-06)
-- Andres Calamaro (andres-calamaro-movistar-arena-2027-05-01): nueva función 2027-05-01 21:00 (otras: 2026-10-30, 2026-11-23)
+- Alejandro Sanz (alejandro-sanz-movistar-arena-2027-03-16): nueva función 2027-03-16 21:00 (otras: 2027-03-09, 2027-03-10, 2027-03-15)
+- Omar Courtz (omar-courtz-movistar-arena-2027-04-16): nueva función 2027-04-16 21:00 (otras: 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04)
+- Omar Courtz (omar-courtz-movistar-arena-2027-04-17): nueva función 2027-04-17 21:00 (otras: 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2027-04-16)
+- Omar Courtz (omar-courtz-movistar-arena-2027-04-18): nueva función 2027-04-18 21:00 (otras: 2026-11-30, 2026-12-02, 2026-12-03, 2026-12-04, 2027-04-16, 2027-04-17)
 
 ## Reprogramados
 
@@ -22,11 +23,13 @@ Ninguno.
 
 ## Cambiados
 
-Ninguno.
+- DISNEY (disney-movistar-arena): pasó a past
+- DISNEY (disney-movistar-arena-2026-12-22): pasó a past
+- DISNEY (disney-movistar-arena-2026-12-23): pasó a past
 
 ## A revisar
 
-- Chapeaux en vivo (chapeaux-en-vivo-movistar-arena-2027-01-21): falta en movistar-arena desde hace 3 corridas
+- Chapeaux en vivo (chapeaux-en-vivo-movistar-arena-2027-01-21): falta en movistar-arena desde hace 4 corridas
 
 ## Sin venue
 
@@ -34,5 +37,4 @@ Ninguno.
 
 ## Posibles anuncios
 
-- movistar-arena — Furor por BOM: Lali y Miranda! agotaron otras dos funciones y anunciaron tres nuevos shows en el Movistar Arena — https://www.clarin.com/espectaculos/furor-bom-lali-miranda-agotaron-funciones-anunciaron-nuevos-shows-movistar-arena_0_lO3l9pLAv8.html — Clarín Espectáculos
 - movistar-arena — Quién toca hoy en el Movistar Arena: todos los recitales y shows de 2027 — https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/ — La Nación Espectáculos
